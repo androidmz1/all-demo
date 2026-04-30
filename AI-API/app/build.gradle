@@ -41,4 +41,12 @@ dependencies {
     implementation 'io.noties.markwon:core:4.6.2'
 
 
+        implementation 'io.noties.markwon:core:4.6.2' // Markwon 核心库
+//        implementation 'io.noties.markwon:ext-strikethrough:4.6.2' // 支持删除线扩展
+//        implementation 'io.noties.markwon:ext-highlight:4.6.2' // 支持高亮扩展
+
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
 }

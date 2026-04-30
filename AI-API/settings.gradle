@@ -2,16 +2,13 @@ pluginManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://maven.aliyun.com/nexus/content/groups/public' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/jcenter' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/google' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/gradle-plugin' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
 
-        jcenter()
         maven { url "https://jitpack.io" }
 
-
-        flatDir {// 添加配置存储库，该存储库将在多个本地目录中查找依赖项。
+        flatDir {
             dirs 'libs'
         }
     }
@@ -21,17 +18,14 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
 
-        maven { url 'https://maven.aliyun.com/nexus/content/groups/public' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/jcenter' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/google' }
-        maven { url 'https://maven.aliyun.com/nexus/content/repositories/gradle-plugin' }
-
-        jcenter()
         maven { url "https://jitpack.io" }
         maven { url "https://dl.gpuinfo.com/apks/repodd" }
 
-        flatDir {// 添加配置存储库，该存储库将在多个本地目录中查找依赖项。
+        flatDir {
             dirs 'libs'
         }
     }
